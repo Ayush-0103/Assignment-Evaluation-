@@ -33,6 +33,8 @@ exactly one Gemini call each, with no retries.
 
 ## C. API Usage and Cost (actual, from real `usage` metadata in the cache files — none estimated)
 
+*(INR figures use the mid-market rate of ₹92.8/$1 as of 2026-12-23 — an approximate reference conversion, not a transaction rate.)*
+
 | Metric | Phase 3 only (42 rows) | Cumulative, first 50 (45 rows) |
 |---|---:|---:|
 | Input tokens | 162,909 | 174,459 |
@@ -40,7 +42,7 @@ exactly one Gemini call each, with no retries.
 | Total tokens | 192,804 | 206,545 |
 | Successful Gemini calls | 42 | 45 |
 | Retry attempts beyond the first | 0 (all 42 succeeded on the first attempt) | 2 (both in Phase 2 — row 4's 2 extra attempts before its historical 503, and the separately-reported row 6 retry run) |
-| Estimated API cost (gemini-3.1-flash-lite, standard tier: $0.25/1M input, $1.50/1M output — [source](https://aistudio.google.com/docs/pricing), sourced this session) | $0.08557 | $0.09174 |
+| Estimated API cost (gemini-3.1-flash-lite, standard tier: $0.25/1M input, $1.50/1M output — [source](https://aistudio.google.com/docs/pricing), sourced this session) | $0.08557 (₹7.94) | $0.09174 (₹8.51) |
 | Sum of per-call reported seconds | 222.1s | 541.3s |
 
 Decisions across all 45: **37 ACCEPT, 8 RESUBMIT** — genuine, Gemini-generated,

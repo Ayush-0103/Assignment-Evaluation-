@@ -66,8 +66,8 @@ in the comparison workbook; neither was silently chosen or hidden.
 | Total input tokens | 407,238 | 1,350,046 | (unaffected by the timing flag) |
 | Total output tokens | 71,082 | 170,219 | (unaffected) |
 | Total tokens | 478,320 | 1,520,265 | (unaffected) |
-| Average cost / assignment | $0.002084 | $0.002201 | (unaffected) |
-| **Total API cost, all 100** | **$0.20843** | **$0.22011** | (unaffected) |
+| Average cost / assignment | $0.002084 (₹0.19) | $0.002201 (₹0.20) | (unaffected) |
+| **Total API cost, all 100** | **$0.20843 (₹19.34)** | **$0.22011 (₹20.43)** | (unaffected) |
 | ACCEPT decisions | 77 | 72 | |
 | RESUBMIT decisions | 23 | 28 | |
 | QC flags raised (UNVERIFIED/QUOTE_NOT_FOUND) | 24 | 17 | |
@@ -76,7 +76,7 @@ Gemini's token usage is tight and predictable across 100 real submissions.
 GPT-6 Luna's token usage per submission is real and verified from provider
 metadata, but — as flagged since Stage 4 — scales with document complexity
 (page-image rendering), not a fixed ratio; it ended up costing **slightly
-more than Gemini overall** ($0.220 vs $0.208) despite its lower headline
+more than Gemini overall** ($0.220 / ₹20.43 vs $0.208 / ₹19.30) despite its lower headline
 per-token price, confirming the variability already observed at small scale
 now holds at 100 real submissions.
 
@@ -84,14 +84,16 @@ now holds at 100 real submissions.
 
 | | Already spent (reused, not re-charged) | New spend this stage | Total (all 100×2, all time) |
 |---|---:|---:|---:|
-| Gemini | $0.09174 | $0.11669 | $0.20843 |
-| GPT-6 Luna | $0.00955 | $0.21056 | $0.22011 |
-| **Combined** | **$0.10129** | **$0.32725** | **$0.42854** |
+| Gemini | $0.09174 (₹8.51) | $0.11669 (₹10.83) | $0.20843 (₹19.34) |
+| GPT-6 Luna | $0.00955 (₹0.89) | $0.21056 (₹19.54) | $0.22011 (₹20.43) |
+| **Combined** | **$0.10129 (₹9.40)** | **$0.32725 (₹30.37)** | **$0.42854 (₹39.77)** |
 
-**GPT-6 Luna budget**: stated $5.00. Spent to date (all time): $0.22011.
-**Remaining: $4.77989.** No shortfall; large margin remains for the next
+*(INR figures use the mid-market rate of ₹92.8/$1 as of 2026-12-23; they are an approximate reference conversion, not a transaction rate.)*
+
+**GPT-6 Luna budget**: stated $5.00 (₹464.00). Spent to date (all time): $0.22011 (₹20.43).
+**Remaining: $4.77989 (₹443.57).** No shortfall; large margin remains for the next
 batch.
-**Gemini**: no explicit budget figure given; total spend to date ($0.208)
+**Gemini**: no explicit budget figure given; total spend to date ($0.208 / ₹19.30)
 remains trivial, but I still cannot verify remaining account balance
 programmatically — recommend an independent check before scaling further.
 

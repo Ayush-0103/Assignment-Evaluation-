@@ -71,18 +71,20 @@ found stale, mismatched, or otherwise non-reusable.
 
 **Already spent (not to be re-spent — these are the reusable results above):**
 
+*(INR figures below use the mid-market rate of ₹92.8/$1 as of 2026-12-23 — an approximate reference conversion, not a transaction rate.)*
+
 | | Calls | Input tokens | Output tokens | Cost |
 |---|---:|---:|---:|---:|
-| Gemini (real) | 45 | 174,459 | 32,086 | $0.09174 |
-| GPT-6 Luna (real) | 3 | 68,898 | 5,329 | $0.00955 |
+| Gemini (real) | 45 | 174,459 | 32,086 | $0.09174 (₹8.51) |
+| GPT-6 Luna (real) | 3 | 68,898 | 5,329 | $0.00955 (₹0.89) |
 
 **Projected cost for the remaining pending calls** — using the real
 per-call cost distribution actually observed, not a single fixed ratio:
 
 | Provider | Pending calls | Observed per-call cost range (n, real) | Low estimate | Mid estimate (avg) | High estimate |
 |---|---:|---|---:|---:|---:|
-| Gemini | 55 | $0.001687–$0.003308 (n=45) | $0.0928 | $0.1121 | $0.1819 |
-| GPT-6 Luna | 97 | $0.001494–$0.005370 (n=3) | $0.1449 | $0.3089 | $0.5209 |
+| Gemini | 55 | $0.001687–$0.003308 (n=45) | $0.0928 (₹8.61) | $0.1121 (₹10.40) | $0.1819 (₹16.88) |
+| GPT-6 Luna | 97 | $0.001494–$0.005370 (n=3) | $0.1449 (₹13.45) | $0.3089 (₹28.67) | $0.5209 (₹48.34) |
 
 **Gemini's range is tight (max is under 2x min across 45 real samples) — this
 estimate is reasonably reliable.** **GPT-6 Luna's range is wide (max is
@@ -96,23 +98,23 @@ will not sharpen until more real Luna calls are made, which is exactly
 what Stage 7 will provide.
 
 **Combined projected total (already spent + pending, both providers):**
-low **$0.339**, mid **$0.522**, high **$0.804** — all well inside the
-stated $5 Luna budget, with no indication of a Gemini-side cost problem
+low **$0.339 (₹31.46)**, mid **$0.522 (₹48.44)**, high **$0.804 (₹74.61)** — all well inside the
+stated $5 (₹464.00) Luna budget, with no indication of a Gemini-side cost problem
 either (total Gemini spend across all 100, low-to-high, projects to
-roughly $0.18–$0.27).
+roughly $0.18–$0.27 / ₹16.70–₹25.06).
 
 ## 8. Budget / Shortfall Check
 
-- **GPT-6 Luna**: stated budget $5.00. Already spent $0.00955. Projected
-  additional spend (pending 97 calls): $0.14–$0.52. **Total projected Luna
-  spend: well under $1, against a $5 budget — no shortfall, large margin.**
+- **GPT-6 Luna**: stated budget $5.00 (₹464.00). Already spent $0.00955 (₹0.89). Projected
+  additional spend (pending 97 calls): $0.14–$0.52 (₹13–₹48). **Total projected Luna
+  spend: well under $1 (₹93), against a $5 (₹464) budget — no shortfall, large margin.**
 - **Gemini**: no explicit budget figure was given beyond "credits may be
   replenished if required." I have **no way to check remaining Gemini
   account balance programmatically** (no balance/quota endpoint was found
   or used) — this is a real, acknowledged gap, not a silent assumption.
   What is verified: billing is demonstrably working (45 real, successfully
   billed calls already completed this session), and the projected
-  additional spend is trivial ($0.09–$0.18). **Recommend you independently
+  additional spend is trivial ($0.09–$0.18 / ₹8–₹17). **Recommend you independently
   confirm sufficient remaining Gemini credit before Stage 6**, though the
   amount needed is small enough that this is unlikely to be a real
   constraint.
@@ -175,8 +177,8 @@ The 100-assignment pool is frozen at
   have both) — zero wasted API spend on these when Stage 6/7 runs.
 - **Pending**: 55 new Gemini calls, 97 new GPT-6 Luna calls — both counts
   verified against the frozen list, not estimated.
-- **Projected additional cost**: $0.23–$0.70 (mid $0.42), against a stated
-  $5 Luna budget with large headroom; Gemini-side balance not independently
+- **Projected additional cost**: $0.23–$0.70 (₹21–₹65, mid $0.42 / ₹38.98), against a stated
+  $5 (₹464) Luna budget with large headroom; Gemini-side balance not independently
   verifiable but the amount needed is trivial.
 - **Both models will evaluate the exact same 100 submissions** — confirmed
   by construction: one frozen list, one `submission_key` per row, both

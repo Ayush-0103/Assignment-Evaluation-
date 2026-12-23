@@ -12,7 +12,7 @@ Rows tested (pending for both models, selected from the frozen pool): **53,
 | Separate JSON cache records | Confirmed: exactly 1 Gemini + 1 Luna cache file per submission, zero collisions |
 | Actual token usage | Real, captured for all 10 (Gemini 2,939–4,564 in / 628–762 out; Luna 2,679–15,054 in / 1,466–2,214 out) |
 | Model-response time | Captured separately per call (Gemini 4.1–177.9s; Luna 14.6–21.9s) |
-| Estimated cost per assignment | Computed from real tokens × verified pricing (Gemini $0.0018–$0.0023; Luna $0.0012–$0.0026) |
+| Estimated cost per assignment | Computed from real tokens × verified pricing (Gemini $0.0018–$0.0023 / ₹0.17–₹0.21; Luna $0.0012–$0.0026 / ₹0.11–₹0.24 — INR at ₹92.8/$1, 2026-12-23 mid-market rate) |
 | Retry/failure logging | 0 retries needed on any of the 10; mechanism already proven correct in Stage 4 |
 
 **No systemic issue, identity mismatch, incorrect PDF mapping, missing usage
